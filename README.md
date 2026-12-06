@@ -146,16 +146,16 @@ A web application designed to simplify college event discovery, registration and
 
 ## 🌐 Let's Connect
 
-I'm always interested in connecting with developers, designers and people who enjoy building innovative things.
-
 <p align="center">
   <a href="https://github.com/prathmeshv-25">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+  </a>
+  <a href="https://linkedin.com/in/prathmesh-vaidya-25pv">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
   </a>
   <a href="https://prathmeshvaidya.vercel.app">
-    <img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white"/>
+    <img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/>
   </a>
-  <!-- Add your LinkedIn and professional email links here -->
 </p>
 
 <div align="center">
